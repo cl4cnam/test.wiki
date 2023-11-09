@@ -1,2 +1,2 @@
 [a](Home)
-[b](Home 2)
+[b](Home2)
